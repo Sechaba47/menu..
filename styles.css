@@ -1,0 +1,234 @@
+
+.slide-menu {
+  position: fixed;
+  top: 0;
+  left: -250px; 
+  width: 250px;
+  height: 100%;
+  background-color: #222;
+  color: whitesmoke;
+  padding-top: 60px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.slide-menu.open {
+  left: 0; 
+}
+
+.slide-menu li {
+  padding: 15px 20px;
+  border-bottom: 1px solid #444;
+}
+
+.slide-menu li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+
+#menu-icon {
+  font-size: 20px;
+  cursor: pointer;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  display: inline-block;
+  position: absolute; /* now relative to header */
+  top: 15px;
+  left: 15px;
+  z-index: 1100;
+  border-radius: 5px;
+}
+
+.item1 {
+  position: relative; /* make it the parent positioning context */
+  grid-area: header;
+  background-color: red;
+  text-align: center;
+  color: #ffffff;
+  height: 80px; /* optional for consistent layout */
+}
+
+
+  
+
+* {
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Lucida Sans", sans-serif;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-areas:
+        'header header header header header header'
+        'menu main main main main right'
+        'footer footer footer footer footer footer';
+      gap: 10px;
+      background-color: black;
+      color: white;
+      padding: 10px;
+    }
+
+    .grid-container > div {
+      padding: 10px;
+      font-size: 16px;
+    }
+
+    .item1 {
+      grid-area: header;
+      background-color: red;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .item1 > h1 {
+      margin-right: 50px;
+      font-size: 40px;
+    }
+
+    .item2 {
+      grid-area: menu;
+    }
+
+    .item2 ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .item2 li {
+      padding: 8px;
+      margin-bottom: 7px;
+      background-color: #33b5e5;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    .item2 li:hover {
+      background-color: #0099cc;
+    }
+
+    .item3 {
+      grid-area: main;
+    }
+
+    .item3 > h1 {
+      font-size: 30px;
+      margin-bottom: 7px;
+    }
+
+    .item3 > p {
+      margin-bottom: 7px;
+    }
+
+    /* Updated item4: now an image container */
+    .item4 {
+      grid-area: right;
+      padding: 0;
+      background-color: transparent;
+    }
+
+    .item4 img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .item5 {
+      grid-area: footer;
+      background-color: green;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    @media only screen and (max-width: 600px) {
+      .item1 {
+        grid-area: 1 / span 6;
+      }
+      .item2 {
+        grid-area: 2 / span 6;
+      }
+      .item3 {
+        grid-area: 3 / span 6;
+      }
+      .item4 {
+        grid-area: 4 / span 6;
+      }
+      .item5 {
+        grid-area: 5 / span 6;
+      }
+    }
+
+    @media only screen and (min-width: 600px) {
+      .item1 {
+        grid-area: 1 / span 6;
+      }
+      .item2 {
+        grid-area: 2 / span 1;
+      }
+      .item3 {
+        grid-area: 2 / span 4;
+      }
+      .item4 {
+        grid-area: 3 / span 6;
+      }
+      .item5 {
+        grid-area: 4 / span 6;
+      }
+    }
+
+    @media only screen and (min-width: 768px) {
+      .item1 {
+        grid-area: 1 / span 6;
+      }
+      .item2 {
+        grid-area: 2 / span 1;
+      }
+      .item3 {
+        grid-area: 2 / span 4;
+      }
+      .item4 {
+        grid-area: 2 / span 1;
+      }
+      .item5 {
+        grid-area: 3 / span 6;
+      }
+    }
+     body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        header {
+            background-color: #006b3f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            margin: 20px 0;
+        }
+        h2 {
+            color: #006b3f;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+        }
